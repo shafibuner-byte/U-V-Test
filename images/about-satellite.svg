@@ -1,0 +1,37 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="450" y1="0" x2="450" y2="620" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#12274D"/>
+    <stop offset="1" stop-color="#0A1426"/>
+  </linearGradient>
+  <linearGradient id="beam" x1="515" y1="164" x2="330" y2="498" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#53C7FF" stop-opacity="0.8"/>
+    <stop offset="1" stop-color="#85F3D3" stop-opacity="0.1"/>
+  </linearGradient>
+</defs>
+<rect width="900" height="620" rx="28" fill="url(#bg)"/>
+<circle cx="136" cy="110" r="3" fill="white"/>
+<circle cx="220" cy="78" r="3" fill="white" fill-opacity="0.8"/>
+<circle cx="782" cy="136" r="3" fill="white"/>
+<g transform="translate(468 118)">
+  <rect x="80" y="28" width="118" height="34" rx="8" fill="#E5F2FF"/>
+  <rect x="-8" y="28" width="118" height="34" rx="8" fill="#E5F2FF"/>
+  <rect x="105" y="16" width="16" height="60" rx="8" fill="#7FD9FF"/>
+  <ellipse cx="113" cy="46" rx="38" ry="38" fill="#15315D" stroke="#A9EEFF" stroke-width="8"/>
+  <circle cx="113" cy="46" r="7" fill="white"/>
+  <path d="M113 46L16 45M113 46L174 45" stroke="#85F3D3" stroke-width="5" stroke-linecap="round"/>
+  <path d="M113 86L97 105" stroke="#E5F2FF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M113 86L129 105" stroke="#E5F2FF" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M574 165L310 472" stroke="url(#beam)" stroke-width="6" stroke-dasharray="10 12" stroke-linecap="round"/>
+<path d="M0 500C102 454 206 448 298 474C376 496 451 519 548 492C664 460 762 463 900 514V620H0V500Z" fill="#183C69"/>
+<g transform="translate(248 385)">
+  <rect x="0" y="74" width="164" height="92" rx="16" fill="#1C446F" stroke="#53C7FF" stroke-width="3"/>
+  <rect x="22" y="95" width="31" height="50" fill="#102546"/>
+  <rect x="66" y="95" width="31" height="50" fill="#102546"/>
+  <rect x="110" y="95" width="31" height="50" fill="#102546"/>
+  <path d="M80 0L130 34H30L80 0Z" fill="#2B5287"/>
+  <rect x="74" y="34" width="12" height="40" fill="#EAF7FF"/>
+  <circle cx="80" cy="0" r="12" fill="#85F3D3"/>
+</g>
+</svg>
